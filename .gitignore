@@ -1,0 +1,57 @@
+# ============================================================
+# Secretos y variables de entorno
+# ============================================================
+# Ignora cualquier .env real, pero conserva los .env.example
+.env
+.env.*
+!.env.example
+
+# ============================================================
+# Python / backend (agente-QA-react)
+# ============================================================
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.uv/
+*.egg-info/
+build/
+dist/
+
+# ============================================================
+# Node / Next.js / frontend (agent-chat-ui)
+# ============================================================
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# ============================================================
+# LangGraph
+# ============================================================
+.langgraph_api/
+
+# ============================================================
+# Logs
+# ============================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================================================
+# Sistema / editores
+# ============================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

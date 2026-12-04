@@ -1,0 +1,24 @@
+[project]
+name = "qa-test-plan-agent"
+version = "0.1.0"
+description = "Agente LangGraph para generar Test Plans desde HUs con Gemini y FastAPI"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.3.10",
+    "langgraph>=1.0.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.1",
+    "langchain-google-genai>=4.5.4",
+    "tavily-python>=0.8.5",
+]
+
+[build-system]
+requires = ["uv_build>=0.8.15,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "simple_agent"
+source-include = [".env.example", "src/simple_agent/templates/**"]
