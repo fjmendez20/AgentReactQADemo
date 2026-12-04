@@ -140,20 +140,6 @@ Cuando el Test Plan aparezca en el chat, la UI permite **copiar el Markdown** o
 
 ---
 
-## Seguridad: qué NO se sube al repositorio
-
-El `.gitignore` raíz excluye secretos y artefactos generados:
-
-- `.env`, `.env.local` y cualquier `.env.*` real (solo se versionan los
-  `.env.example`).
-- Entornos virtuales (`.venv/`), `node_modules/`, `.next/`, `__pycache__/`,
-  `.ruff_cache/`, `.mypy_cache/`, `.langgraph_api/` y logs.
-
-Nunca subas tus claves reales. Si una clave se expuso, **rótala** y genera una
-nueva en el proveedor correspondiente.
-
----
-
 ## Versiones
 
 - Backend: `qa-test-plan-agent` v0.1.0 — Python >= 3.13
